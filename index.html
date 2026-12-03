@@ -310,7 +310,7 @@
   bgBack.src  = firstBg;
   bgFront.src = firstBg;
  
-  audio.volume = 0.3;
+  audio.volume = 0.1;
   var playPromise = audio.play();
   if (playPromise !== undefined) {
     playPromise.catch(function(error) { console.log("Autoplay prevented"); });
